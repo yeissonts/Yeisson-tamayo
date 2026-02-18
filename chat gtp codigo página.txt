@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yeisson Tamayo | Consultor y Docente Universitario</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f6f9;
+    color:#333;
+}
+header{
+    background:#0d1b2a;
+    color:white;
+    padding:30px;
+    text-align:center;
+}
+header h1{
+    margin:0;
+    font-size:32px;
+}
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+.section{
+    padding:40px 10%;
+}
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+.card h3{
+    color:#1b263b;
+}
+.price{
+    font-size:20px;
+    font-weight:bold;
+    margin:15px 0;
+}
+button{
+    background:#c9a227;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+button:hover{
+    background:#a88b1e;
+}
+footer{
+    background:#0d1b2a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Yeisson Tamayo</h1>
+    <p>Consultor Empresarial | Docente Universitario | Conferencista</p>
+</header>
+
+<section class="section">
+    <h2>Servicios Profesionales</h2>
+    <div class="services">
+
+        <div class="card">
+            <h3>Consultoría en Análisis y Valoración de Empresas</h3>
+            <p>Diagnóstico financiero, proyecciones, flujos de caja y valoración empresarial.</p>
+            <div class="price">$800 USD</div>
+            <button>Solicitar Servicio</button>
+        </div>
+
+        <div class="card">
+            <h3>Asesoría en Investigación de Mercados</h3>
+            <p>Diseño metodológico, análisis de datos y estrategias de mercado.</p>
+            <div class="price">$500 USD</div>
+            <button>Solicitar Servicio</button>
+        </div>
+
+        <div class="card">
+            <h3>Conferencias Empresariales</h3>
+            <p>Microeconomía aplicada, marketing estratégico y finanzas corporativas.</p>
+            <div class="price">$1200 USD</div>
+            <button>Contratar Conferencia</button>
+        </div>
+
+        <div class="card">
+            <h3>Clases Personalizadas Universitarias</h3>
+            <p>Microeconomía, Matemáticas Financieras y Análisis Empresarial.</p>
+            <div class="price">$60 USD / hora</div>
+            <button>Agendar Clase</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Sobre mí</h2>
+    <p>Soy Yeisson Tamayo, docente universitario en el área de Economía y consultor empresarial especializado en análisis financiero y valoración de empresas. He acompañado organizaciones y estudiantes en procesos de crecimiento estratégico y toma de decisiones basadas en datos.</p>
+</section>
+
+<footer>
+    <p>Contacto: yeisson@email.com | Bogotá, Colombia</p>
+</footer>
+
+</body>
+</html>
